@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TimeZone - Watch Collection</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif;}
+
+body{
+background:url('watchbg.jpg') no-repeat center center fixed;
+background-size:cover;
+color:#333;
+line-height:1.5;
+scroll-behavior:smooth;
+}
+
+a{text-decoration:none;color:inherit;}
+
+header{
+background:linear-gradient(90deg,#222,#555);
+padding:15px 30px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+color:#fff;
+box-shadow:0 5px 10px rgba(0,0,0,0.2);
+border-radius:15px;
+margin:20px auto;
+max-width:1200px;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+header h1{font-size:26px;font-weight:bold;}
+
+nav a{
+margin-left:15px;
+font-weight:bold;
+color:#fff;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#ddd;
+transform:scale(1.05);
+}
+
+/* Section Layout */
+
+.section-hero{
+display:flex;
+align-items:center;
+justify-content:center;
+flex-wrap:wrap;
+gap:30px;
+padding:60px 20px;
+border-radius:25px;
+margin-bottom:20px;
+background:rgba(255,255,255,0.9);
+animation:fadeIn 1s ease-in-out;
+}
+
+.section-hero img{
+width:100%;
+max-width:350px;
+border-radius:20px;
+box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+
+.section-hero .text{
+flex:1;
+min-width:250px;
+text-align:left;
+}
+
+.section-hero h2{
+font-size:36px;
+color:#111;
+margin-bottom:15px;
+}
+
+.section-hero p{
+font-size:18px;
+margin-bottom:20px;
+}
+
+.section-hero .quote{
+font-style:italic;
+color:#555;
+border-left:4px solid #333;
+padding-left:10px;
+}
+
+/* Product Cards */
+
+.product-grid{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+margin-top:20px;
+}
+
+.product-card{
+background:#fff;
+width:200px;
+padding:15px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.product-card:hover{
+transform:translateY(-5px) scale(1.03);
+box-shadow:0 10px 20px rgba(0,0,0,0.15);
+}
+
+.product-card img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:12px;
+margin-bottom:10px;
+}
+
+.product-card h4{
+margin-bottom:8px;
+color:#222;
+}
+
+.product-card p{
+font-size:14px;
+color:#555;
+}
+
+/* Footer */
+
+footer{
+background:linear-gradient(90deg,#222,#555);
+color:#fff;
+text-align:center;
+padding:20px;
+margin-top:30px;
+border-radius:25px;
+font-style:italic;
+}
+
+/* Animation */
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(20px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+.section-hero{flex-direction:column;}
+.section-hero h2{font-size:28px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>TimeZone</h1>
+<nav>
+<a href="#collection">Collection</a>
+<a href="#features">Features</a>
+<a href="#products">Top Watches</a>
+</nav>
+</header>
+
+<!-- Hero Section -->
+
+<section class="section-hero">
+<div>
+<img src="https://globalboutique.com/wp-content/uploads/2023/05/featured-gold-watches-800x600.jpg" alt="Luxury Watch">
+</div>
+
+<div class="text">
+<h2>Premium Watch Collection</h2>
+<p>Discover stylish and modern watches designed for every occasion. From classic elegance to smart innovation.</p>
+<p class="quote">"A watch is not just for time, it's a symbol of style."</p>
+</div>
+</section>
+
+<!-- Watch Collection -->
+
+<section class="section-hero" id="collection">
+<div>
+<img src="https://www.darveys.com/blog/wp-content/uploads/2024/05/worlds-most-expensive-watch-brands.jpg" alt="Watch Style">
+</div>
+
+<div class="text">
+<h2>Popular Watch Styles</h2>
+
+<ul>
+<li>Luxury watches for premium style.</li>
+<li>Sport watches for active lifestyles.</li>
+<li>Smart watches with modern technology.</li>
+<li>Classic analog watches for timeless elegance.</li>
+<li>Casual watches for everyday fashion.</li>
+</ul>
+
+<p class="quote">"The right watch completes your personality."</p>
+</div>
+</section>
+
+<!-- Features -->
+
+<section class="section-hero" id="features">
+<div>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIHVUpGsDmk-_TXP6VfZ6fJOfK4SaBsd9BQw&s" alt="Watch Features">
+</div>
+
+<div class="text">
+
+<h2>Why Choose Our Watches?</h2>
+
+<ol>
+<li>High-quality stainless steel design.</li>
+<li>Water resistant technology.</li>
+<li>Long-lasting battery life.</li>
+<li>Elegant and stylish appearance.</li>
+<li>Perfect for both casual and formal wear.</li>
+
+</ol>
+
+<p class="quote">"Precision and style in every second."</p>
+
+</div>
+</section>
+
+<!-- Products -->
+
+<section class="section-hero" id="products">
+
+<div class="text">
+
+<h2>Top Watches</h2>
+
+<div class="product-grid">
+
+<div class="product-card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTproV6Bnf_a_gDdnXolBZs0Bjh_TWVhQLSQ&s">
+<h4>Luxury Analog Watch</h4>
+<p>Elegant design with premium leather strap.</p>
+</div>
+
+<div class="product-card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCW9dSRXtWBmSl8T4vjwCnFPGl67rGDZPEaQ&s">
+<h4>Smart Watch</h4>
+<p>Track fitness, notifications and health.</p>
+</div>
+
+<div class="product-card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN8lHUukJbY8e52_lCqp9e18ixcwQNqTejEQ&s">
+<h4>Sport Watch</h4>
+<p>Perfect for workouts and outdoor activities.</p>
+</div>
+
+</div>
+
+<p class="quote">"Time moves forward, make every second stylish."</p>
+
+</div>
+
+<div>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6ThfwYcSZyO_PoedZo0I_j-irH0WF5oLPAw&s">
+</div>
+
+</section>
+
+<footer>
+<p>Great style is always timeless</p>
+</footer>
+
+</body>
+</html>

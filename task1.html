@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>My protfolio</title>
+        <meta name="Viewport" content="width=device-width,initial-scale=1.0">
+
+       <style>
+            *{
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: Arial,sans-serif;
+            }
+            body {
+                background: #f4f6f9;
+                color: #333;
+                line-height: 1.6;
+            }
+            header {
+                background: linear-gradient(135deg, #4e73df, #e452bf);
+                color:white;
+                text-align: center;
+                padding: 40px 20px;
+
+            }
+            header h1 {
+                font-size: 40px;
+
+            }
+            header p {
+                margin-top: 10px;
+                font-size: 18px;
+
+            }
+            section {
+                padding: 50px 10%;
+
+            }
+            h2 {
+                text-align: center;
+                margin-bottom: 30px;
+                color: #4e73df;
+
+            }
+            .about-container img {
+                width: 200px;
+                border-radius: 50%;
+                border: 5px solid #4e73df;
+
+            }
+            .skills-list span {
+                background: #4e73df;
+                color: white;
+                padding: 10px 20px;
+                border-radius: 20px;
+                font-size: 14px;
+
+            }
+            .projects-container {
+                display: grid;
+                grid-template-columns: repeat(auto-fit,minmax(250px, 1fr));
+                gap: 20px;
+            }
+            .project-card {
+                background: white;
+                padding: 20px;
+                border-radius: 10px;
+                box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+                transition:0.3s;
+
+            }
+            .project-card:hover {
+                transform:translateY(-10px);
+
+            }
+            .project-card img {
+                width:100%;
+                border-radius: 10px;
+
+            }
+            .resume-btn {
+                display: block;
+                width: 200px;
+                margin: 20px auto;
+                text-align: center;
+                background: #85d2b6;
+                color: white;
+                padding: 12px;
+                border-radius: 25px;
+                text-decoration: none;
+                font-weight: bold;
+
+            }
+            .resume-btn:hover {
+                background: #6b9f8d;
+
+            }
+            .contact-info {
+                text-align: center;
+
+            }
+
+            footer {
+                background: #2e2e2e;
+                color:white;
+                text-align: center;
+                padding:15px;
+                margin-top: 40px;
+            }
+            @media (max-width: 768px) {
+                .about-container {
+                    flex-direction: column;
+                    text-align: center;
+                }
+            
+            }
+
+        </style> 
+    </head>
+    <body>
+        
+        <header>
+            <h1>Shreya Khandre</h1>
+            <p> Web Developer | Designer | Programmer</p>
+        </header>
+
+        
+        <section id="about">
+    <h2>About Me</h2>
+    <div class="about-container">
+        <img src="c:\Users\khand\Downloads\shreya.jpg" alt=" My Image">
+                <p>
+                    Hello! I'm a passionate web developer with skills in HTML & CSS, JavaScript.
+                    I love building responsive and user-friendly websites.
+                    I am always eager to learn new technologies and improve my skills.
+
+                </p>
+            </div>
+        </section>
+
+        
+        <section id="Skills">
+            <h2> My Skills</h2>
+            <div class="skills-list">
+                <center>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Python</span>
+                <span>SQL</span>
+                </center>
+                </div>
+                </section>
+
+                
+                <section id="projects">
+                    <h2>My Projects</h2>
+                    <div class="projects-container">
+                        <div class="project-card">
+                            <img src="project1.jpg"alt="project 1">
+                            <h3>Protfolio Website</h3>
+                            <p>A responsive personal Portfolio built using HTML and CSS.</p>
+                        </div>
+                        <div class="project-card">
+                            <img src="project2.jpg" alt="project 2">
+                            <h3>Contact Manager</h3>
+                            <p>A simple contact management system with search and update features.</p>
+
+                        </div>
+                        <div class="project-card">
+                            <img src="project3.jpg" alt="Project 3">
+                            <h3>Calculator App</h3>
+                            <p>A basic calculator designed with clean UI and functional operations.</p>
+
+                        </div>
+
+
+                    </div>
+                </section>
+
+                
+                <section id="resume">
+                    <h2>Resume</h2>
+                    <a href="resume.pdf" downlod class="resume-btn">Downlod Resume</a>
+
+                </section>
+
+                
+                <section id="contact">
+                    <h2>Contact Me</h2>
+                    <div class="contact-info">
+                        <p>Email: shreya123@email.com</p>
+                        <p>Phone: +91 xxxxxxxx16</p>
+
+
+                
+                <footer>
+                    <p>2026 Shreya Khandre | Computer Science</p>
+                </footer>
+            </div>
+        </section>
+
+    </body>
+    
+</html>
